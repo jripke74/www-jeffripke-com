@@ -8,6 +8,7 @@ import MapYourTravelsPrivacy from "./MapYourTravelsPrivacy.jsx";
 import CampDucksPrivacy from "./CampDucksPrivacy.jsx";
 import StitchClubPrivacy from "./StitchClubPrivacy.jsx";
 import LocusPrivacy from "./LocusPrivacy.jsx";
+import RollbookPrivacy from "./RollbookPrivacy.jsx";
 import { useDocumentTitle, useFocusHeading } from "./ui.jsx";
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="/camp-ducks/privacy" element={<CampDucksPrivacy />} />
         <Route path="/stitch-club-stickers/privacy" element={<StitchClubPrivacy />} />
         <Route path="/locus/privacy" element={<LocusPrivacy />} />
+        <Route path="/rollbook/privacy" element={<RollbookPrivacy />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<Missing />} />
       </Routes>

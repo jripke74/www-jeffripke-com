@@ -32,6 +32,7 @@ export default function ProjectDetail() {
     "camp-ducks": "/camp-ducks/privacy",
     "stitch-club-stickers": "/stitch-club-stickers/privacy",
     locus: "/locus/privacy",
+    rollbook: "/rollbook/privacy",
   }[project.slug];
 
   return (

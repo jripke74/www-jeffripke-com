@@ -1,4 +1,4 @@
-const SEED_VERSION = 17;
+const SEED_VERSION = 18;
 
 const profile = {
   id: 1,
@@ -128,7 +128,7 @@ const projects = [
         phone: true,
       },
     ],
-    sortOrder: 3,
+    sortOrder: 4,
   },
   {
     id: 6,
@@ -182,6 +182,24 @@ const projects = [
     sortOrder: 2,
   },
   {
+    id: 7,
+    slug: "rollbook",
+    title: "Rollbook",
+    summary:
+      "An iOS catalog for videos that stay in Photos. Titles, people, places, trips, and a file you can export.",
+    body: [
+      "Rollbook is a SwiftUI app for the videos you want to catalog. You pick them from the Photos library. The video files stay there. Rollbook keeps a catalog on the phone: title, camera, date, duration, size, location, people, and place names.",
+      "The map shows videos that have a location. A trip is videos taken within a few days in the same area. A collection is a saved mix of a person, a place, a year, and a camera. You can tag several videos at once and play a list in order.",
+      "Place names are optional. When that lookup is on, the video’s coordinate goes to Apple. The video does not. Rollbook does not scan faces. The catalog can be exported as a file that lists the metadata and tags, not the videos.",
+    ].join("\n\n"),
+    status: "In progress",
+    stack: ["Swift", "SwiftUI", "SwiftData", "iOS"],
+    linkUrl: null,
+    linkLabel: null,
+    images: [],
+    sortOrder: 3,
+  },
+  {
     id: 4,
     slug: "camp-ducks",
     title: "Camp Ducks",
@@ -203,7 +221,7 @@ const projects = [
         height: 834,
       },
     ],
-    sortOrder: 4,
+    sortOrder: 5,
   },
   {
     id: 5,
@@ -227,7 +245,7 @@ const projects = [
         height: 816,
       },
     ],
-    sortOrder: 5,
+    sortOrder: 6,
   },
   {
     id: 3,
@@ -245,7 +263,7 @@ const projects = [
     linkUrl: null,
     linkLabel: null,
     images: [],
-    sortOrder: 6,
+    sortOrder: 7,
   },
 ];
 
