@@ -5,6 +5,7 @@ import Projects from "./Projects.jsx";
 import ProjectDetail from "./ProjectDetail.jsx";
 import Contact from "./Contact.jsx";
 import MapYourTravelsPrivacy from "./MapYourTravelsPrivacy.jsx";
+import SantaClausPrivacy from "./SantaClausPrivacy.jsx";
 import CampDucksPrivacy from "./CampDucksPrivacy.jsx";
 import StitchClubPrivacy from "./StitchClubPrivacy.jsx";
 import LocusPrivacy from "./LocusPrivacy.jsx";
@@ -19,6 +20,7 @@ export default function App() {
         <Route path="/projects" element={<Projects />} />
         <Route path="/projects/:slug" element={<ProjectDetail />} />
         <Route path="/map-your-travels/privacy" element={<MapYourTravelsPrivacy />} />
+        <Route path="/santa-claus/privacy" element={<SantaClausPrivacy />} />
         <Route path="/camp-ducks/privacy" element={<CampDucksPrivacy />} />
         <Route path="/stitch-club-stickers/privacy" element={<StitchClubPrivacy />} />
         <Route path="/locus/privacy" element={<LocusPrivacy />} />

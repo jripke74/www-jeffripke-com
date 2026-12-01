@@ -1,4 +1,4 @@
-const SEED_VERSION = 19;
+const SEED_VERSION = 21;
 
 const profile = {
   id: 1,
@@ -233,6 +233,30 @@ const projects = [
     sortOrder: 3,
   },
   {
+    id: 8,
+    slug: "santa-claus",
+    title: "Santa Claus",
+    summary: "An iOS sticker pack of Santa and Christmas art for Messages.",
+    body: [
+      "Santa Claus is a sticker pack I made for Messages. Santa has long silver hair and a full beard. The other stickers are the rest of Christmas: a tree, a snowman, hot cocoa, and more.",
+      "The stickers send from a conversation in Messages. The app on the Home Screen is a gallery of the same pack.",
+    ].join("\n\n"),
+    status: "In progress",
+    stack: ["Swift", "SwiftUI", "iOS"],
+    linkUrl: null,
+    linkLabel: null,
+    images: [
+      {
+        src: "/santa-claus-stickers.jpg",
+        alt: "Santa Claus sticker sheet of Santa and Christmas art with holiday words.",
+        caption: "Sticker sheet",
+        width: 1036,
+        height: 2610,
+      },
+    ],
+    sortOrder: 5,
+  },
+  {
     id: 4,
     slug: "camp-ducks",
     title: "Camp Ducks",
@@ -254,7 +278,7 @@ const projects = [
         height: 834,
       },
     ],
-    sortOrder: 5,
+    sortOrder: 6,
   },
   {
     id: 5,
@@ -278,7 +302,7 @@ const projects = [
         height: 816,
       },
     ],
-    sortOrder: 6,
+    sortOrder: 7,
   },
   {
     id: 3,
@@ -296,7 +320,7 @@ const projects = [
     linkUrl: null,
     linkLabel: null,
     images: [],
-    sortOrder: 7,
+    sortOrder: 8,
   },
 ];
 

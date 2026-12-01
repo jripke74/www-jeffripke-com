@@ -29,6 +29,7 @@ export default function ProjectDetail() {
   const paragraphs = project.body.split("\n\n");
   const privacyPath = {
     "map-your-travels": "/map-your-travels/privacy",
+    "santa-claus": "/santa-claus/privacy",
     "camp-ducks": "/camp-ducks/privacy",
     "stitch-club-stickers": "/stitch-club-stickers/privacy",
     locus: "/locus/privacy",

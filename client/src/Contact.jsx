@@ -9,6 +9,7 @@ const TOPICS = [
   { value: "map-your-travels", label: "Map Your Travels iOS App" },
   { value: "locus", label: "Locus iOS App" },
   { value: "rollbook", label: "Rollbook iOS App" },
+  { value: "santa-claus", label: "Santa Claus iOS Stickers" },
   { value: "camp-ducks", label: "Camp Ducks iOS Stickers" },
   { value: "stitch-club-stickers", label: "Stitch Club Stickers" },
   { value: "other", label: "Something else" },

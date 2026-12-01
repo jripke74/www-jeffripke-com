@@ -5,7 +5,7 @@
   },
   "/projects": {
     "title": "Projects | Jeff Ripke",
-    "description": "Software Jeff Ripke is building, including Ripke Media, Locus, Rollbook, Map Your Travels, Camp Ducks, and Stitch Club Stickers."
+    "description": "Software Jeff Ripke is building, including Ripke Media, Locus, Rollbook, Map Your Travels, Santa Claus, Camp Ducks, and Stitch Club Stickers."
   },
   "/contact": {
     "title": "Contact | Jeff Ripke",
@@ -14,6 +14,10 @@
   "/map-your-travels/privacy": {
     "title": "Map Your Travels privacy policy | Jeff Ripke",
     "description": "Map Your Travels keeps the route on the phone. Jeff Ripke does not receive your trips."
+  },
+  "/santa-claus/privacy": {
+    "title": "Santa Claus privacy policy | Jeff Ripke",
+    "description": "Santa Claus does not collect personal information. Stickers stay on the phone."
   },
   "/camp-ducks/privacy": {
     "title": "Camp Ducks privacy policy | Jeff Ripke",
