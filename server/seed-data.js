@@ -1,4 +1,4 @@
-const SEED_VERSION = 18;
+const SEED_VERSION = 19;
 
 const profile = {
   id: 1,
@@ -196,7 +196,40 @@ const projects = [
     stack: ["Swift", "SwiftUI", "SwiftData", "iOS"],
     linkUrl: null,
     linkLabel: null,
-    images: [],
+    images: [
+      {
+        src: "/rollbook-library.png",
+        alt: "Rollbook library, a grid of videos with durations, grouped by month.",
+        caption: "Library",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+      {
+        src: "/rollbook-detail.png",
+        alt: "Rollbook video detail for Tunnel View, shot on a Canon EOS R5, lasting 7 minutes 42 seconds.",
+        caption: "Video",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+      {
+        src: "/rollbook-people.png",
+        alt: "Rollbook video with Jonah and Maya tagged and the place St. Johns Bridge.",
+        caption: "People and place",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+      {
+        src: "/rollbook-map.png",
+        alt: "Rollbook map of the western United States with video pins in Washington, Oregon, and California.",
+        caption: "Map",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+    ],
     sortOrder: 3,
   },
   {
