@@ -31,6 +31,7 @@ export default function ProjectDetail() {
     "map-your-travels": "/map-your-travels/privacy",
     "camp-ducks": "/camp-ducks/privacy",
     "stitch-club-stickers": "/stitch-club-stickers/privacy",
+    locus: "/locus/privacy",
   }[project.slug];
 
   return (

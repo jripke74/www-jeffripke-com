@@ -5,7 +5,7 @@
   },
   "/projects": {
     "title": "Projects | Jeff Ripke",
-    "description": "Software Jeff Ripke is building, including Ripke Media, Map Your Travels, Camp Ducks, and Stitch Club Stickers."
+    "description": "Software Jeff Ripke is building, including Ripke Media, Locus, Map Your Travels, Camp Ducks, and Stitch Club Stickers."
   },
   "/contact": {
     "title": "Contact | Jeff Ripke",
@@ -22,5 +22,9 @@
   "/stitch-club-stickers/privacy": {
     "title": "Stitch Club Stickers privacy policy | Jeff Ripke",
     "description": "Stitch Club Stickers does not collect personal information. Stickers stay on the phone."
+  },
+  "/locus/privacy": {
+    "title": "Locus privacy policy | Jeff Ripke",
+    "description": "Locus keeps the photo catalog on the phone. Images are not uploaded."
   }
 }

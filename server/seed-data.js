@@ -1,4 +1,4 @@
-const SEED_VERSION = 16;
+const SEED_VERSION = 17;
 
 const profile = {
   id: 1,
@@ -128,6 +128,57 @@ const projects = [
         phone: true,
       },
     ],
+    sortOrder: 3,
+  },
+  {
+    id: 6,
+    slug: "locus",
+    title: "Locus",
+    summary:
+      "An iOS catalog for photos that stay in Photos. Camera, people, places, trips, and a file you can export.",
+    body: [
+      "Locus is a SwiftUI app for the photos you want to study. You import them from the Photos library. The image files stay there. Locus keeps a catalog on the phone: camera, lens, exposure, date, size, location, people, and place names.",
+      "The map groups nearby photos. A trip is photos taken within a few days in the same area. A collection is a saved mix of a person, a place, a year, and a camera. You can tag several photos at once.",
+      "Place names are optional. When that lookup is on, the photo’s coordinate goes to Apple. The image does not. The catalog can be exported as a file that lists the metadata and tags, not the pictures.",
+    ].join("\n\n"),
+    status: "In progress",
+    stack: ["Swift", "SwiftUI", "SwiftData", "iOS"],
+    linkUrl: null,
+    linkLabel: null,
+    images: [
+      {
+        src: "/locus-library.png",
+        alt: "Locus library, a grid of imported photos with Library, Map, and Browse tabs.",
+        caption: "Library",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+      {
+        src: "/locus-detail.png",
+        alt: "Locus photo detail showing a Canon EOS R5, a 35mm lens, aperture, shutter speed, ISO, date, and Tunnel View.",
+        caption: "Photo",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+      {
+        src: "/locus-people.png",
+        alt: "Locus photo with Maya and Jonah tagged and the place St. Johns Bridge.",
+        caption: "People and place",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+      {
+        src: "/locus-map.png",
+        alt: "Locus map of the western United States with photo clusters in Washington, Oregon, and California.",
+        caption: "Map",
+        width: 660,
+        height: 1434,
+        phone: true,
+      },
+    ],
     sortOrder: 2,
   },
   {
@@ -152,7 +203,7 @@ const projects = [
         height: 834,
       },
     ],
-    sortOrder: 3,
+    sortOrder: 4,
   },
   {
     id: 5,
@@ -176,7 +227,7 @@ const projects = [
         height: 816,
       },
     ],
-    sortOrder: 4,
+    sortOrder: 5,
   },
   {
     id: 3,
@@ -194,7 +245,7 @@ const projects = [
     linkUrl: null,
     linkLabel: null,
     images: [],
-    sortOrder: 5,
+    sortOrder: 6,
   },
 ];
 
