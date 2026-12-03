@@ -1,4 +1,4 @@
-const SEED_VERSION = 22;
+const SEED_VERSION = 23;
 
 const profile = {
   id: 1,
@@ -158,6 +158,14 @@ const projects = [
         src: "/thread-identifier-identify.png",
         alt: "Thread Identifier matching code 501 Sun and noting that spool 220 Sunbeam is already in the collection.",
         caption: "Identify",
+        width: 1206,
+        height: 2622,
+        phone: true,
+      },
+      {
+        src: "/thread-identifier-chart.png",
+        alt: "Thread Identifier chart of Isacord colors, filtered to all colors, with Sunbeam 220 marked as owned.",
+        caption: "Chart",
         width: 1206,
         height: 2622,
         phone: true,

@@ -503,10 +503,13 @@ a:hover {
 .work-shot-phone {
   display: flex;
   justify-content: center;
+  width: min(100%, 14rem);
+  justify-self: center;
 }
 
 .work-shot-phone img {
-  width: min(100%, 14rem);
+  width: 100%;
+  height: auto;
   border-radius: 1.1rem;
 }
 
@@ -531,6 +534,7 @@ a:hover {
 
 .shot-list > .shot-phone {
   flex: 0 1 18rem;
+  width: min(100%, 18rem);
 }
 
 .shot-list figure {
@@ -722,11 +726,13 @@ button.primary:disabled {
   }
 
   .work-row-phone {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) 14rem;
   }
 
   .work-shot-phone {
     justify-content: flex-end;
+    justify-self: end;
+    width: 14rem;
   }
 
   .job-head {
