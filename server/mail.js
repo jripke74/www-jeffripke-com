@@ -6,6 +6,7 @@ const TOPIC_LABELS = {
   "map-your-travels": "Map Your Travels iOS App",
   locus: "Locus iOS App",
   rollbook: "Rollbook iOS App",
+  "thread-identifier": "Thread Identifier iOS App",
   "santa-claus": "Santa Claus iOS Stickers",
   "camp-ducks": "Camp Ducks iOS Stickers",
   "stitch-club-stickers": "Stitch Club Stickers",

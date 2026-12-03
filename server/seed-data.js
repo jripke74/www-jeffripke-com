@@ -1,4 +1,4 @@
-const SEED_VERSION = 21;
+const SEED_VERSION = 22;
 
 const profile = {
   id: 1,
@@ -128,6 +128,41 @@ const projects = [
         phone: true,
       },
     ],
+    sortOrder: 5,
+  },
+  {
+    id: 9,
+    slug: "thread-identifier",
+    title: "Thread Identifier",
+    summary:
+      "An iOS app that matches Isacord thread by name, QR code, or color, and keeps the spools you own on the phone.",
+    body: [
+      "Thread Identifier is a SwiftUI app for an Isacord polyester collection. You can match a label, a QR code, or a color sample to the chart, then keep a record of the spools you own.",
+      "The collection stores a quantity and where the spool sits, such as a drawer or a box. Colors you still need stay on a separate list. The chart can show every color, only the ones you own, or the ones you do not. When a match is a color you do not own, the app shows the closest spool already in the collection.",
+      "A share button writes a plain list of codes, names, spool counts, storage notes, and colors you need. That list leaves the phone only when you share it. The match is unofficial. It is not made by Madeira or WAWAK.",
+    ].join("\n\n"),
+    status: "In progress",
+    stack: ["Swift", "SwiftUI", "SwiftData", "iOS"],
+    linkUrl: null,
+    linkLabel: null,
+    images: [
+      {
+        src: "/thread-identifier-collection.png",
+        alt: "Thread Identifier collection with Sunbeam 220 stored in box 2, and tabs for threads you own and colors you need.",
+        caption: "Collection",
+        width: 1206,
+        height: 2622,
+        phone: true,
+      },
+      {
+        src: "/thread-identifier-identify.png",
+        alt: "Thread Identifier matching code 501 Sun and noting that spool 220 Sunbeam is already in the collection.",
+        caption: "Identify",
+        width: 1206,
+        height: 2622,
+        phone: true,
+      },
+    ],
     sortOrder: 4,
   },
   {
@@ -254,7 +289,7 @@ const projects = [
         height: 2610,
       },
     ],
-    sortOrder: 5,
+    sortOrder: 6,
   },
   {
     id: 4,
@@ -278,7 +313,7 @@ const projects = [
         height: 834,
       },
     ],
-    sortOrder: 6,
+    sortOrder: 7,
   },
   {
     id: 5,
@@ -302,7 +337,7 @@ const projects = [
         height: 816,
       },
     ],
-    sortOrder: 7,
+    sortOrder: 8,
   },
   {
     id: 3,
@@ -320,7 +355,7 @@ const projects = [
     linkUrl: null,
     linkLabel: null,
     images: [],
-    sortOrder: 8,
+    sortOrder: 9,
   },
 ];
 

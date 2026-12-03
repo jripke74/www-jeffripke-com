@@ -34,6 +34,7 @@ export default function ProjectDetail() {
     "stitch-club-stickers": "/stitch-club-stickers/privacy",
     locus: "/locus/privacy",
     rollbook: "/rollbook/privacy",
+    "thread-identifier": "/thread-identifier/privacy",
   }[project.slug];
 
   return (

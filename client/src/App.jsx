@@ -10,6 +10,7 @@ import CampDucksPrivacy from "./CampDucksPrivacy.jsx";
 import StitchClubPrivacy from "./StitchClubPrivacy.jsx";
 import LocusPrivacy from "./LocusPrivacy.jsx";
 import RollbookPrivacy from "./RollbookPrivacy.jsx";
+import ThreadIdentifierPrivacy from "./ThreadIdentifierPrivacy.jsx";
 import { useDocumentTitle, useFocusHeading } from "./ui.jsx";
 
 export default function App() {
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="/stitch-club-stickers/privacy" element={<StitchClubPrivacy />} />
         <Route path="/locus/privacy" element={<LocusPrivacy />} />
         <Route path="/rollbook/privacy" element={<RollbookPrivacy />} />
+        <Route path="/thread-identifier/privacy" element={<ThreadIdentifierPrivacy />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<Missing />} />
       </Routes>

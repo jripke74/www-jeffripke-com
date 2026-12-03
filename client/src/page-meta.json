@@ -5,7 +5,7 @@
   },
   "/projects": {
     "title": "Projects | Jeff Ripke",
-    "description": "Software Jeff Ripke is building, including Ripke Media, Locus, Rollbook, Map Your Travels, Santa Claus, Camp Ducks, and Stitch Club Stickers."
+    "description": "Software Jeff Ripke is building, including Ripke Media, Locus, Rollbook, Thread Identifier, Map Your Travels, Santa Claus, Camp Ducks, and Stitch Club Stickers."
   },
   "/contact": {
     "title": "Contact | Jeff Ripke",
@@ -34,5 +34,9 @@
   "/rollbook/privacy": {
     "title": "Rollbook privacy policy | Jeff Ripke",
     "description": "Rollbook keeps the video catalog on the phone. Videos are not uploaded."
+  },
+  "/thread-identifier/privacy": {
+    "title": "Thread Identifier privacy policy | Jeff Ripke",
+    "description": "Thread Identifier keeps the thread collection on the phone. Pictures used to match a color are not uploaded."
   }
 }
