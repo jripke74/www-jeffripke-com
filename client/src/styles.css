@@ -729,6 +729,10 @@ button.primary:disabled {
     grid-template-columns: minmax(0, 1fr) 14rem;
   }
 
+  .work-row-plain {
+    grid-template-columns: minmax(0, 42rem);
+  }
+
   .work-shot-phone {
     justify-content: flex-end;
     justify-self: end;

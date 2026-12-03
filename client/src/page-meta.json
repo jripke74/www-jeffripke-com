@@ -5,7 +5,15 @@
   },
   "/projects": {
     "title": "Projects | Jeff Ripke",
-    "description": "Software Jeff Ripke is building, including Ripke Media, Locus, Rollbook, Thread Identifier, Map Your Travels, Santa Claus, Camp Ducks, and Stitch Club Stickers."
+    "description": "Software Jeff Ripke is building, including Ripke Media, iOS apps, and sticker packs."
+  },
+  "/projects/ios-apps": {
+    "title": "iOS apps | Jeff Ripke",
+    "description": "iOS apps Jeff Ripke is building: Locus, Rollbook, Thread Identifier, and Map Your Travels."
+  },
+  "/projects/sticker-packs": {
+    "title": "Sticker packs | Jeff Ripke",
+    "description": "iOS sticker packs Jeff Ripke made for Messages: Santa Claus, Camp Ducks, and Stitch Club Stickers."
   },
   "/contact": {
     "title": "Contact | Jeff Ripke",

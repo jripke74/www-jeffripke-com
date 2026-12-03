@@ -52,7 +52,7 @@ export default function Home() {
       <section className="section home-section" id="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Projects</h2>
         <p className="section-note">Software I am building.</p>
-        <ProjectIndex projects={projectState.data.projects} titleLevel="h3" />
+        <ProjectIndex projects={projectState.data.projects} titleLevel="h3" collections />
       </section>
 
       <section className="section home-section" aria-labelledby="training-heading">

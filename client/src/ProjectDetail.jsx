@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router-dom";
+import { collectionForSlug } from "./collections.js";
 import { ExternalLink, LoadError, Loading, useDocumentTitle, useFetch, useFocusHeading } from "./ui.jsx";
 
 export default function ProjectDetail() {
@@ -26,6 +27,7 @@ export default function ProjectDetail() {
   }
 
   const project = state.data.project;
+  const collection = collectionForSlug(project.slug);
   const paragraphs = project.body.split("\n\n");
   const privacyPath = {
     "map-your-travels": "/map-your-travels/privacy",
@@ -75,8 +77,8 @@ export default function ProjectDetail() {
             {project.linkLabel}
           </ExternalLink>
         ) : null}
-        <Link className="button secondary" to="/projects">
-          All projects
+        <Link className="button secondary" to={collection ? collection.path : "/projects"}>
+          {collection ? collection.title : "All projects"}
         </Link>
       </div>
     </article>

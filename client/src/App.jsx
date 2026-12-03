@@ -1,7 +1,7 @@
 import { Route, Routes } from "react-router-dom";
 import Layout from "./Layout.jsx";
 import Home from "./Home.jsx";
-import Projects from "./Projects.jsx";
+import Projects, { IosApps, StickerPacks } from "./Projects.jsx";
 import ProjectDetail from "./ProjectDetail.jsx";
 import Contact from "./Contact.jsx";
 import MapYourTravelsPrivacy from "./MapYourTravelsPrivacy.jsx";
@@ -19,6 +19,8 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />
+        <Route path="/projects/ios-apps" element={<IosApps />} />
+        <Route path="/projects/sticker-packs" element={<StickerPacks />} />
         <Route path="/projects/:slug" element={<ProjectDetail />} />
         <Route path="/map-your-travels/privacy" element={<MapYourTravelsPrivacy />} />
         <Route path="/santa-claus/privacy" element={<SantaClausPrivacy />} />
