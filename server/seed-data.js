@@ -1,4 +1,4 @@
-const SEED_VERSION = 23;
+const SEED_VERSION = 24;
 
 const profile = {
   id: 1,
@@ -143,8 +143,8 @@ const projects = [
     ].join("\n\n"),
     status: "In progress",
     stack: ["Swift", "SwiftUI", "SwiftData", "iOS"],
-    linkUrl: null,
-    linkLabel: null,
+    linkUrl: "https://apps.apple.com/us/app/thread-identifier/id6842653071",
+    linkLabel: "View on the App Store",
     images: [
       {
         src: "/thread-identifier-collection.png",
