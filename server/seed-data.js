@@ -1,4 +1,4 @@
-const SEED_VERSION = 24;
+const SEED_VERSION = 28;
 
 const profile = {
   id: 1,
@@ -286,8 +286,8 @@ const projects = [
     ].join("\n\n"),
     status: "In progress",
     stack: ["Swift", "SwiftUI", "iOS"],
-    linkUrl: null,
-    linkLabel: null,
+    linkUrl: "https://apps.apple.com/us/app/christmas-2026-sticker-pack/id6841686168",
+    linkLabel: "View on the App Store",
     images: [
       {
         src: "/santa-claus-stickers.jpg",
@@ -310,8 +310,8 @@ const projects = [
     ].join("\n\n"),
     status: "In progress",
     stack: ["Swift", "SwiftUI", "iOS"],
-    linkUrl: null,
-    linkLabel: null,
+    linkUrl: "https://apps.apple.com/us/app/camp-ducks-stickers/id6836826296",
+    linkLabel: "View on the App Store",
     images: [
       {
         src: "/camp-ducks-stickers.png",
@@ -334,8 +334,8 @@ const projects = [
     ].join("\n\n"),
     status: "In progress",
     stack: ["Swift", "SwiftUI", "iOS"],
-    linkUrl: null,
-    linkLabel: null,
+    linkUrl: "https://apps.apple.com/us/app/stitch-club-stickers/id6837382140",
+    linkLabel: "View on the App Store",
     images: [
       {
         src: "/stitch-club-stickers.png",
