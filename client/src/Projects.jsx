@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { COLLECTIONS, countLabel, foldProjects } from "./collections.js";
 import pageMeta from "./page-meta.json";
-import { LoadError, Loading, useDocumentTitle, useFetch, useFocusHeading } from "./ui.jsx";
+import { ExternalLink, LoadError, Loading, useDocumentTitle, useFetch, useFocusHeading } from "./ui.jsx";
 
 export function ProjectIndex({ projects, titleLevel = "h2", collections = false }) {
   const Title = titleLevel;
@@ -109,6 +109,13 @@ export function ProjectCollection({ path }) {
         <p className="eyebrow">Selected work</p>
         <h1>{collection.title}</h1>
         <p className="lede prose">{collection.lede}</p>
+        {collection.linkUrl && collection.linkLabel ? (
+          <div className="button-row hero-actions">
+            <ExternalLink className="button primary" href={collection.linkUrl}>
+              {collection.linkLabel}
+            </ExternalLink>
+          </div>
+        ) : null}
       </header>
       <ProjectIndex projects={projects} />
       <p>

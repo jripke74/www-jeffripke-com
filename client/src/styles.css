@@ -277,6 +277,10 @@ a:hover {
   margin-bottom: 0;
 }
 
+.hero-actions {
+  margin-top: 1.25rem;
+}
+
 .portrait {
   display: block;
   width: 100%;

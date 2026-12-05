@@ -5,6 +5,8 @@ export const COLLECTIONS = [
     lede: "Apps I am building for iPhone.",
     summary: "Photo and video catalogs, thread matching, and a recorder for drives.",
     noun: "app",
+    linkUrl: "https://apps.apple.com/us/developer/jeff-ripke/id6833191258",
+    linkLabel: "View on the App Store",
     slugs: ["locus", "rollbook", "thread-identifier", "map-your-travels"],
   },
   {
